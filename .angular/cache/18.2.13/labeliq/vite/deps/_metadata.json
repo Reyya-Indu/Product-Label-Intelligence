@@ -1,0 +1,43 @@
+{
+  "hash": "4f8efe55",
+  "configHash": "0eca5911",
+  "lockfileHash": "e8f13c6d",
+  "browserHash": "99bbfd03",
+  "optimized": {
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "a7bcdf11",
+      "needsInterop": false
+    },
+    "@angular/forms": {
+      "src": "../../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
+      "file": "@angular_forms.js",
+      "fileHash": "b4358f6f",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "5d35b074",
+      "needsInterop": false
+    },
+    "tesseract.js": {
+      "src": "../../../../../../node_modules/tesseract.js/src/index.js",
+      "file": "tesseract__js.js",
+      "fileHash": "e0f62b21",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-HFPGY5U7": {
+      "file": "chunk-HFPGY5U7.js"
+    },
+    "chunk-DKCS72JN": {
+      "file": "chunk-DKCS72JN.js"
+    },
+    "chunk-EIB7IA3J": {
+      "file": "chunk-EIB7IA3J.js"
+    }
+  }
+}
